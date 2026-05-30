@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CustomViewKotlin</string>
+    <string name="error_number_ending_zero">El número no pot acabar en 0</string>
+</resources>
